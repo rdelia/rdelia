@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Raffaele
 
-<!--
-**rdelia/rdelia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Solutions Consultant & Technical Account Manager** for enterprise SaaS. PMP-certified, based in Valencia, Spain.
 
-Here are some ideas to get you started:
+I help customers get real value from complex platforms: implementations, integrations, pre-sales and customer success, with 15+ years of experience across engineering, delivery and customer-facing roles.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Find me
+
+- Website and CV: [raffaeledelia.com](https://raffaeledelia.com)
+- LinkedIn: [linkedin.com/in/raffaeledelia](https://www.linkedin.com/in/raffaeledelia/)
+- Personal project: [Buscatango](https://www.buscatango.com/en/), a multilingual tango events directory supported by AI
+
+## Side projects
+
+- [ics-viewer](https://github.com/rdelia/ics-viewer): a simple Windows viewer for iCalendar (.ics) files, with calendar and list views
+- [morse-trainer](https://github.com/rdelia/morse-trainer): a local-first PWA to learn Morse code, from first tones to QSO copy
+- [cmatrix-win](https://github.com/rdelia/cmatrix-win): a Matrix digital rain effect for the Windows terminal, written in C
+
+## Skills
+
+Jira and Atlassian platforms, REST APIs and integrations, SQL, PHP, JavaScript, Python, AI and automation workflows.
